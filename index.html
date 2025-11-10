@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RapidFlow - Automatisation n8n pour PME</title>
+    <meta name="description" content="Automatisez vos processus métier en 7-10 jours avec RapidFlow. Solutions d'automatisation sur-mesure avec n8n pour PME.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Calendly Widget -->
+    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <img src="Rapid_Flow_Logo.png" alt="RapidFlow" class="logo-img">
+                    <span class="logo-text">RapidFlow</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#solutions">Solutions</a>
+                    <a href="#approche">Approche</a>
+                    <a href="#cas-usage">Cas d'usage</a>
+                    <a href="#contact" class="cta-nav">Nous contacter</a>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Automatisez vos processus métier
+                        <span class="highlight">en 7-10 jours</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Solutions d'automatisation sur-mesure avec n8n pour PME. 
+                        De la qualification de leads à l'IA générative, nous transformons 
+                        vos workflows manuels en systèmes intelligents.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="https://calendly.com/rapidflow-pro/30min" class="btn btn-primary calendly-link">
+                            Réserver un appel gratuit
+                        </a>
+                        <a href="#solutions" class="btn btn-secondary">
+                            Découvrir nos solutions
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="workflow-illustration">
+                        <div class="flow-card">
+                            <div class="flow-icon">📊</div>
+                            <span>Données</span>
+                        </div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-card">
+                            <div class="flow-icon">⚡</div>
+                            <span>Automatisation</span>
+                        </div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-card">
+                            <div class="flow-icon">🎯</div>
+                            <span>Résultats</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problems Section -->
+    <section class="problems" id="problemes">
+        <div class="container">
+            <h2 class="section-title">Les défis des PME en 2025</h2>
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">⏰</div>
+                    <h3>Tâches répétitives chronophages</h3>
+                    <p>Vos équipes perdent 40% de leur temps dans des tâches sans valeur ajoutée</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">📊</div>
+                    <h3>Données dispersées entre outils</h3>
+                    <p>Informations éclatées entre CRM, emails, fichiers Excel...</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">🐌</div>
+                    <h3>Réponses clients trop lentes</h3>
+                    <p>Délai de réponse moyen >24h, perte de leads qualifiés</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">❌</div>
+                    <h3>Erreurs humaines coûteuses</h3>
+                    <p>Saisies manuelles = erreurs, retards et frustrations</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">👁️</div>
+                    <h3>Manque de visibilité sur les processus</h3>
+                    <p>Impossible de suivre l'avancement sans relances manuelles</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">📈</div>
+                    <h3>Difficulté à scaler sans recruter</h3>
+                    <p>Croissance limitée par la capacité d'intervention humaine</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Approach Section -->
+    <section class="approach" id="approche">
+        <div class="container">
+            <h2 class="section-title">Une méthodologie éprouvée, des résultats garantis</h2>
+            <div class="approach-timeline">
+                <div class="approach-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Audit gratuit (30min)</h3>
+                        <p>Analyse de vos besoins et identification des quick wins</p>
+                    </div>
+                </div>
+                <div class="approach-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Conception sur-mesure</h3>
+                        <p>Design du workflow optimal avec maquettes interactives</p>
+                    </div>
+                </div>
+                <div class="approach-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Déploiement rapide</h3>
+                        <p>Livraison en 7-10 jours avec tests complets</p>
+                    </div>
+                </div>
+                <div class="approach-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Formation & autonomie</h3>
+                        <p>Transfert de compétences complet et documentation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="solutions" id="solutions">
+        <div class="container">
+            <h2 class="section-title">Tous vos projets d'automatisation sont réalisables</h2>
+            <p class="section-subtitle">De la simple intégration à l'IA avancée, nous maîtrisons l'ensemble du spectre</p>
+            
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <div class="solution-icon">🤖</div>
+                    <h3>RAG & IA Générative</h3>
+                    <ul>
+                        <li>Assistant intelligent sur vos documents internes</li>
+                        <li>Réponses instantanées basées sur votre base de connaissances</li>
+                        <li>Intégration Slack, Teams, email</li>
+                    </ul>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="solution-icon">📥</div>
+                    <h3>Qualification de Leads Automatique</h3>
+                    <ul>
+                        <li>Capture multi-canal (formulaires, emails, LinkedIn)</li>
+                        <li>Enrichissement automatique des données</li>
+                        <li>Scoring et routage intelligent vers vos commerciaux</li>
+                    </ul>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="solution-icon">💼</div>
+                    <h3>Pipeline Commercial Intelligent</h3>
+                    <ul>
+                        <li>Synchronisation CRM automatique</li>
+                        <li>Relances personnalisées selon le comportement</li>
+                        <li>Reporting en temps réel</li>
+                    </ul>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="solution-icon">🎫</div>
+                    <h3>Gestion de Tickets Support</h3>
+                    <ul>
+                        <li>Tri et priorisation automatique</li>
+                        <li>Réponses suggérées par IA</li>
+                        <li>Escalade intelligente</li>
+                    </ul>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="solution-icon">💰</div>
+                    <h3>Facturation & Paiements</h3>
+                    <ul>
+                        <li>Génération automatique de devis/factures</li>
+                        <li>Relances de paiement personnalisées</li>
+                        <li>Réconciliation bancaire</li>
+                    </ul>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="solution-icon">✨</div>
+                    <h3>Onboarding Client Automatisé</h3>
+                    <ul>
+                        <li>Parcours personnalisé selon le profil</li>
+                        <li>Documents et accès provisionnés automatiquement</li>
+                        <li>Suivi de progression en temps réel</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="solutions-cta">
+                <a href="https://calendly.com/rapidflow-pro/30min" class="btn btn-primary calendly-link">
+                    Votre projet n'est pas listé ? Parlons-en !
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- n8n Benefits Section -->
+    <section class="n8n-benefits">
+        <div class="container">
+            <h2 class="section-title">La puissance de n8n, l'expertise RapidFlow</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔓</div>
+                    <h3>Open-source & souverain</h3>
+                    <p>Hébergement France possible, contrôle total sur vos données</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔗</div>
+                    <h3>400+ intégrations natives</h3>
+                    <p>Google, Slack, CRM, et bien plus encore</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Coût maîtrisé</h3>
+                    <p>Jusqu'à 10x moins cher que Zapier/Make sur le long terme</p>
+                </div>
+            </div>
+            <p class="benefits-note">
+                Nous gérons l'hébergement OU vous accompagnons sur votre infrastructure
+            </p>
+        </div>
+    </section>
+
+    <!-- Use Cases Section -->
+    <section class="use-cases" id="cas-usage">
+        <div class="container">
+            <h2 class="section-title">Cas d'usage concrets</h2>
+            <div class="cases-grid">
+                <div class="case-card">
+                    <div class="case-header">
+                        <h3>Cabinet de conseil RH</h3>
+                        <span class="case-size">45 employés</span>
+                    </div>
+                    <div class="case-content">
+                        <div class="case-problem">
+                            <strong>Problème :</strong> 10h/semaine perdues en saisie manuelle
+                        </div>
+                        <div class="case-solution">
+                            <strong>Solution :</strong> Pipeline de qualification + CRM sync
+                        </div>
+                        <div class="case-result">
+                            <strong>Résultat :</strong> 80% de temps gagné, 0 lead perdu
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-card">
+                    <div class="case-header">
+                        <h3>E-commerce B2B</h3>
+                        <span class="case-size">30 employés</span>
+                    </div>
+                    <div class="case-content">
+                        <div class="case-problem">
+                            <strong>Problème :</strong> Support débordé, délais de réponse >24h
+                        </div>
+                        <div class="case-solution">
+                            <strong>Solution :</strong> RAG sur documentation produit + tickets automatisés
+                        </div>
+                        <div class="case-result">
+                            <strong>Résultat :</strong> Réponses instantanées, satisfaction client +40%
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-card">
+                    <div class="case-header">
+                        <h3>Agence marketing</h3>
+                        <span class="case-size">20 employés</span>
+                    </div>
+                    <div class="case-content">
+                        <div class="case-problem">
+                            <strong>Problème :</strong> Onboarding client chaotique
+                        </div>
+                        <div class="case-solution">
+                            <strong>Solution :</strong> Workflow automatisé de A à Z
+                        </div>
+                        <div class="case-result">
+                            <strong>Résultat :</strong> Délai réduit de 5 jours à 1 jour
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">L'expertise au service de votre croissance</h2>
+            <div class="about-content">
+                <p class="about-text">
+                    RapidFlow est né de la conviction que l'automatisation doit être accessible aux PME. 
+                    Spécialisés en n8n et IA générative, nous livrons des solutions opérationnelles en 7-10 jours, 
+                    avec formation complète pour votre autonomie. Chaque projet est unique, chaque solution est sur-mesure.
+                </p>
+                <div class="certifications">
+                    <div class="cert-badge">
+                        <div class="cert-icon">🏆</div>
+                        <span>n8n Certified</span>
+                    </div>
+                    <div class="cert-badge">
+                        <div class="cert-icon">🤖</div>
+                        <span>OpenAI Partner</span>
+                    </div>
+                    <div class="cert-badge">
+                        <div class="cert-icon">☁️</div>
+                        <span>Google Cloud</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">Questions fréquentes</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Combien coûte une automatisation ?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>À partir de 1 000€ pour une automatisation simple, jusqu'à 15 000€ pour des workflows complexes avec IA. Le ROI est généralement atteint en 3-6 mois grâce au temps gagné.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Combien de temps pour la mise en place ?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>7-10 jours ouvrés en moyenne. Cela inclut l'audit, la conception, le développement, les tests et la formation. Les projets plus complexes peuvent prendre 2-3 semaines.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Dois-je héberger n8n moi-même ?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Non, nous proposons l'hébergement géré sur nos serveurs en France. Vous pouvez aussi choisir l'auto-hébergement, nous vous accompagnons dans les deux cas.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Que se passe-t-il après la livraison ?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nous vous formons à l'utilisation et à la maintenance, fournissons une documentation complète, et restons disponibles pendant 30 jours pour tout support. Un contrat de maintenance est aussi possible.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Puis-je modifier les workflows ensuite ?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Oui, vous gardez un accès complet à n8n. La formation inclut les bases de modification. Pour des changements complexes, nous proposons un support à la demande.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Quels outils pouvez-vous connecter ?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Plus de 400 intégrations disponibles : CRM (Salesforce, HubSpot, Pipedrive), Google Workspace, Microsoft 365, Slack, Teams, bases de données, APIs REST, et bien plus.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta">
+        <div class="container">
+            <h2 class="cta-title">Prêt à automatiser votre croissance ?</h2>
+            <div class="cta-options">
+                <div class="cta-option">
+                    <h3>Réserver un appel stratégique (30min)</h3>
+                    <p>Audit gratuit de vos processus et identification des opportunités</p>
+                    <a href="https://calendly.com/rapidflow-pro/30min" class="btn btn-primary calendly-link">
+                        Choisir un créneau
+                    </a>
+                </div>
+                <div class="cta-option">
+                    <h3>Nous contacter par email</h3>
+                    <p>Envoyez-nous votre projet et recevez une réponse sous 24h</p>
+                    <button class="btn btn-secondary" onclick="scrollToContact()">
+                        Remplir le formulaire
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Nous contacter</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Nom *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="company">Entreprise *</label>
+                    <input type="text" id="company" name="company" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Téléphone (optionnel)</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group full-width">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="Rapid_Flow_Logo.png" alt="RapidFlow" class="footer-logo">
+                    <p>Automatisation intelligente pour PME</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Navigation</h4>
+                        <a href="#solutions">Solutions</a>
+                        <a href="#approche">Approche</a>
+                        <a href="#cas-usage">Cas d'usage</a>
+                        <a href="#faq">FAQ</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Contact</h4>
+                        <a href="mailto:rapidflow.pro@gmail.com">rapidflow.pro@gmail.com</a>
+                        <a href="https://calendly.com/rapidflow-pro/30min" class="calendly-link">Réserver un appel</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Légal</h4>
+                        <a href="#">Mentions légales</a>
+                        <a href="#">Politique de confidentialité</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 RapidFlow - Tous droits réservés</p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" aria-label="Twitter">Twitter</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript"></script>
+    <script src="script.js"></script>
+</body>
+</html>
